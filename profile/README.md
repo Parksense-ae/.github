@@ -35,4 +35,4 @@ ParkSense AE provides the following browser-based tools at [https://parksense-ae
 ### 4. Official Properties
 
 * **Primary Web Application:** https://parksense-ae.vercel.app
-* **GitHub Organization:** https://github.com
+* **GitHub Organization:** [https://github.com](https://github.com/Parksense-ae)
